@@ -68,7 +68,14 @@ CoreBackup is an all-in-one Windows utility designed to help you protect your fi
 
 ## Screenshots
 
-Screenshots coming soon.
+<img width="540" height="300" alt="image" src="https://github.com/user-attachments/assets/d286c042-7e7c-472f-b3b0-9b354054fcd0" />
+<img width="1085" height="672" alt="image" src="https://github.com/user-attachments/assets/82b42cdc-80ad-493c-94ba-3f5fd47789aa" />
+<img width="1085" height="672" alt="image" src="https://github.com/user-attachments/assets/32ff4f89-9d02-43ad-acb4-6f63db50c930" />
+<img width="1085" height="672" alt="image" src="https://github.com/user-attachments/assets/0cecec7d-9e1c-4790-87f7-7dcfa1aab000" />
+
+
+
+
 
 ---
 
